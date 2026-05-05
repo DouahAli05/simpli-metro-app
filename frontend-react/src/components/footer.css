@@ -1,0 +1,26 @@
+.footer {
+  background: #003366;
+  color: white;
+  padding: 24px 16px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 0.95rem;
+  margin-top: 4rem;
+  border-top: 3px solid #FFD700;
+}
+
+.footer p {
+  margin: 8px 0;
+}
+
+.footer .social-links a {
+  color: #FFD700;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.footer .social-links a:hover {
+  color: #ffffff;
+}

@@ -1,0 +1,27 @@
+/* src/components/BuyTicket.css */
+.buy-ticket {
+  margin: 1rem 0;
+}
+
+.btn-buy {
+  background-color: #d32f2f;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-buy:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.qr-container {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.error {
+  color: #d32f2f;
+  margin-top: 0.5rem;
+}

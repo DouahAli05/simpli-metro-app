@@ -1,0 +1,79 @@
+.historique-container {
+  background-color: #F5F5F5;
+  min-height: 100vh;
+  padding: 2rem;
+  color: #212121;
+}
+
+.historique-container h1 {
+  text-align: center;
+  color: #1976D2;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+.message-error, .message-info {
+  text-align: center;
+  color: #D32F2F;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.historique-list {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.historique-item {
+  background-color: #FFFFFF;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: transform 0.3s;
+}
+
+.historique-item:hover {
+  transform: translateY(-5px);
+}
+
+.historique-details {
+  font-size: 1rem;
+  color: #424242;
+}
+
+.historique-status {
+  font-size: 0.95rem;
+  color: #424242;
+}
+
+.status-badge {
+  background-color: #FFD700;
+  color: #212121;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-weight: bold;
+  margin-left: 0.5rem;
+}
+
+.btn-qr {
+  background-color: #1976D2;
+  color: #FFFFFF;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  align-self: flex-start;
+}
+
+.btn-qr:hover {
+  background-color: #1565C0;
+}

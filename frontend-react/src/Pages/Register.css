@@ -1,0 +1,78 @@
+.welcome-card {
+  background: rgba(10, 10, 10, 0.7);
+  backdrop-filter: blur(8px);
+  padding: 3rem;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  width: 350px;
+  max-width: 90%;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.title {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+input {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #f0f0f0;
+}
+
+input:focus {
+  outline: none;
+  border: 2px solid #FFD700;
+}
+
+.primary {
+  background-color: #FFD700;
+  color: #333;
+  padding: 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary:hover {
+  opacity: 0.9;
+}
+
+.secondary {
+  background-color: transparent;
+  border: 2px solid #1976D2;
+  color: #1976D2;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.secondary:hover {
+  background-color: #1976D2;
+  color: white;
+}
+
+.links {
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.links a {
+  color: #FFD700;
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
